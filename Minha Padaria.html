@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>casa trigo</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="logo-container">
+
+            <div class="logo-icon">
+                <img src="img/logo-casa-trigo.png" alt="Logo casa trigo">
+            </div>
+
+            <a href="#" class="logo-text">
+                casa trigo
+            </a>
+
+        </div>
+
+        <nav>
+
+            <ul class="menu">
+
+                <li>
+                    <a href="#cardapio">
+                        Cardápio
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#encomendas">
+                        Encomendas
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contato">
+                        Contato
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#carreira">
+                        Trabalhe Conosco
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#cliente" class="btn-menu">
+                        Área do Cliente
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+                panificação artesanal
+            </span>
+
+            <h1>
+                feito com calma,<br>
+                servido com carinho.
+            </h1>
+
+            <p>
+                Pães artesanais, cafés especiais e receitas preparadas
+                diariamente para transformar momentos simples em
+                experiências acolhedoras.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#cardapio" class="btn-primary">
+                    conhecer cardápio
+                </a>
+
+                <a href="#encomendas" class="btn-secondary">
+                    fazer encomenda
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE -->
+
+    <section class="sobre">
+
+        <div class="section-title">
+
+            <span>nossa história</span>
+
+            <h2>
+                tradição, aroma e aconchego
+            </h2>
+
+        </div>
+
+        <div class="sobre-grid">
+
+            <div>
+
+                <p>
+                    A casa trigo nasceu da paixão pela panificação
+                    artesanal e pelo prazer de compartilhar momentos
+                    ao redor da mesa.
+                </p>
+
+                <p>
+                    Valorizamos ingredientes selecionados,
+                    fermentação natural e receitas preparadas
+                    com calma.
+                </p>
+
+            </div>
+
+            <img src="img/sobre.jpg"
+                 alt="Produção artesanal">
+
+        </div>
+
+    </section>
+
+    <!-- CARDÁPIO -->
+
+    <section class="cardapio" id="cardapio">
+
+        <div class="section-title">
+
+            <span>seleção da casa</span>
+
+            <h2>
+                cardápio
+            </h2>
+
+        </div>
+
+        <!-- AFFORDANCE -->
+        <div class="categorias">
+
+            <a href="#padaria" class="categoria-btn">
+                Padaria
+            </a>
+
+            <a href="#cafes" class="categoria-btn">
+                Cafés
+            </a>
+
+            <a href="#doces" class="categoria-btn">
+                Doces
+            </a>
+
+        </div>
+
+        <!-- IMAGEM DO CARDÁPIO -->
+
+        <img
+            src="img/cardapio.png"
+            alt="Cardápio casa trigo"
+            class="cardapio-banner">
+
+
+    </section>
+
+    <!-- ENCOMENDAS -->
+
+    <section class="encomendas" id="encomendas">
+
+        <div class="section-title">
+
+            <span>pedido antecipado</span>
+
+            <h2>
+                encomendas
+            </h2>
+
+        </div>
+
+        <form class="formulario">
+
+            <input
+                type="text"
+                placeholder="Nome completo"
+                required>
+
+            <input
+                type="tel"
+                placeholder="Telefone"
+                required>
+
+            <select required>
+
+                <option>Selecione uma categoria</option>
+
+                <option>Pães Artesanais</option>
+
+                <option>Bolos</option>
+
+                <option>Doces</option>
+
+                <option>Cestas Especiais</option>
+
+            </select>
+
+            <textarea
+                rows="5"
+                placeholder="Descreva seu pedido">
+            </textarea>
+
+            <button type="submit">
+                enviar encomenda
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- CONTATO -->
+
+    <section class="contato" id="contato">
+
+        <div class="section-title">
+
+            <span>fale conosco</span>
+
+            <h2>
+                contato
+            </h2>
+
+        </div>
+
+        <div class="contato-info">
+
+            <p>
+                Rua das Flores, 123
+            </p>
+
+            <p>
+                São Paulo - SP
+            </p>
+
+            <p>
+                (11) 91234-5678
+            </p>
+
+            <p>
+                contato@casatrigo.com.br
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CARREIRA -->
+
+    <section class="carreira" id="carreira">
+
+        <div class="section-title">
+
+            <span>cresça conosco</span>
+
+            <h2>
+                trabalhe conosco
+            </h2>
+
+        </div>
+
+        <p class="texto-centro">
+
+            Estamos sempre em busca de pessoas apaixonadas
+            por hospitalidade, café e panificação artesanal.
+
+        </p>
+
+        <div class="centro">
+
+            <a href="#" class="btn-primary">
+                enviar currículo
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ÁREA DO CLIENTE -->
+
+    <section class="cliente" id="cliente">
+
+        <div class="section-title">
+
+            <span>acesso exclusivo</span>
+
+            <h2>
+                área do cliente
+            </h2>
+
+        </div>
+
+        <form class="formulario">
+
+            <input
+                type="email"
+                placeholder="E-mail">
+
+            <input
+                type="password"
+                placeholder="Senha">
+
+            <button type="submit">
+                entrar
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+
+                <h3>casa trigo</h3>
+
+                <p>
+                    feito com calma, servido com carinho.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>horários</h4>
+
+                <p>segunda a sábado</p>
+
+                <p>06h às 20h</p>
+
+            </div>
+
+            <div>
+
+                <h4>contato</h4>
+
+                <p>(11) 91234-5678</p>
+
+                <p>contato@casatrigo.com.br</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-copy">
+
+            © 2025 casa trigo
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
